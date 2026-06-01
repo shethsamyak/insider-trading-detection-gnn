@@ -130,6 +130,3 @@ venv.bak/
 **/models/*.pkl
 **/models/*.pt
 **/models/*.pth
-
-# Strange empty directory
-**/{data,models,results}/
